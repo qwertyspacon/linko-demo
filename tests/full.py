@@ -1,6 +1,6 @@
 import asyncio, json, os, sys
 from playwright.async_api import async_playwright
-BASE="http://127.0.0.1:8099/"
+BASE=os.environ.get("BASE","http://127.0.0.1:8099/")  # BASE=https://qwertyspacon.github.io/linko-demo/ — живая
 OUT="/home/sharof/workspace/tmp/linko-shots"; os.makedirs(OUT,exist_ok=True)
 errs=[]; checks=[]
 def ok(name,cond,extra=""):
