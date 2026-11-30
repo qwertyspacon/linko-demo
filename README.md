@@ -7,5 +7,5 @@
 Вход: agent1 / agent2 / agent3 / super / admin / boss, пароль 1234.
 Сброс демо-данных: «Ещё» → «Сбросить демо-данные».
 
-Проверка: `python3 tests/full.py` (Playwright, 390×844, 20 проверок по SPEC.md).
+Проверка: живая — `BASE=https://qwertyspacon.github.io/linko-demo/ python3 tests/full.py`; локально — сначала `python3 -m http.server 8099` в `demo/` (Playwright, 390×844, 20 проверок по SPEC.md).
 Спецификация: ../SPEC.md. Исследование: ../research/.
